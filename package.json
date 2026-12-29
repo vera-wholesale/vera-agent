@@ -1,0 +1,1 @@
+{"description":"Vera, a trilingual wholesale-buying assistant that runs on a Fly.io Sprite and files buyer leads as GitHub Issues through a Sprites connector.","engines":{"node":">=20"},"license":"MIT","name":"vera-wholesale-agent","private":true,"scripts":{"start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
